@@ -1,0 +1,7 @@
+{
+    "threshold": 0.6,
+    "frame_skip": 8,
+    "det_size": "640",
+    "theme": "Dark",
+    "preset": "Balanced"
+}
